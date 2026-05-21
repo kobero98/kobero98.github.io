@@ -4,12 +4,29 @@ permalink: /teaching/so-2526/
 collection: teaching
 type: "Corso Triennale"
 venue: "University of Rome - Tor Vergata, Ingegneria Informatica"
-date: 2025-03-09
+date: 2026-03-09
 location: "Rome, Italy"
 
 ---
 
 ## Sistemi Operativi – Tutoraggio
+
+## Sistemi Operativi – Tutoraggio
+### 25 Maggio 2026 — Annullata
+- Lezione di tutoraggio Anullata a causa assenza del tutor. 
+
+---
+
+### 18 Maggio 2026 — Esercizi Pipe/FIFO/SHARED MEM
+- Risoluzione eserci su Pipe
+- [Slide](/files/slides/SO8.pdf)
+- codici:
+    -   [pipe](/files/slides/tutoraggio8/es1_pipe.c)   
+    -   [command](/files/slides/tutoraggio8/es2_command.c),[executor](/files/slides/tutoraggio8/es2_executor.c)
+    -   [fruit picker 2](/files/slides/tutoraggio8/es3_fruitpicker.c)
+
+---
+
 ### 11 Maggio 2026 — Esercizi Pipe
 - Risoluzione eserci su Pipe
 - [Slide](/files/slides/SO7.pdf)
