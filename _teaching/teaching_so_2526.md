@@ -11,7 +11,15 @@ location: "Rome, Italy"
 
 ## Sistemi Operativi – Tutoraggio
 
-## Sistemi Operativi – Tutoraggio
+### 8 Giugno 2026 — Lezione Finale
+- Risoluzione Esercizi di esame tipologia 4. 
+- [Slide](/files/slides/SO9.pdf)
+- codici:
+    -   [Esame_22_09_2022](/files/slides/tutoraggio9/esamePratico_22_09_2022.c)
+    -   [Esame_23_02_2023](/files/slides/tutoraggio9/esamePratico_23_02_2023.c)
+
+---
+
 ### 25 Maggio 2026 — Annullata
 - Lezione di tutoraggio Anullata a causa assenza del tutor. 
 
