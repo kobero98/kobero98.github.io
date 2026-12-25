@@ -11,6 +11,12 @@ location: "Rome, Italy"
 ## Fondamenti di Informatica – Tutoraggio
 
 ---
+### 18 Dicembre 2026 — Terza lezione
+- Ripasso su Strutture dati, liste, pile, code e ordinamento. 
+- [Slide](/files/tutoraggioFoI2627/lezione3/lezione3.pdf)
+- codici:
+    -   [Esercizi](/files/tutoraggioFoI2627/lezione3/esercizi.zip)
+
 
 ### 09 Dicembre 2026 — Seconda lezione
 - Ripasso su Stringhe, maschere di bit e Inizio lettura CSV. 
